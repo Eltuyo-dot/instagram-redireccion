@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Redirigiendo...</title>
+
+    <!-- Redirección automática -->
+    <meta http-equiv="refresh" content="0; url=https://www.instagram.com/TU_USUARIO/">
+</head>
+
+<body>
+    <h2>Redirigiendo a Instagram...</h2>
+
+    <p>
+        Si no sucede automáticamente,
+        <a href="https://www.instagram.com/angelagomezz05/">
+            haz clic aquí
+        </a>
+    </p>
+</body>
+</html>
